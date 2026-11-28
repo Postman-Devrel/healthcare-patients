@@ -80,7 +80,7 @@ The API contract is `openapi.yaml` (single source of truth) and the Postman coll
 CI runs the platform API quality gate (`.github/workflows/quality-gate.yml`, config `quality-gate.yml`). Locally:
 
 ```bash
-npx github:healthcare-org-app/healthcare-api-quality-gate#v1 run   # report in gate-results/report.md
+npx github:Postman-Devrel/healthcare-api-quality-gate#v1 run   # report in gate-results/report.md
 ```
 
 See `CLAUDE.md` for the change loop.

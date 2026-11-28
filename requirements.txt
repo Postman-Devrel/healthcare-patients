@@ -6,4 +6,4 @@ PyJWT>=2.8.0
 pyyaml>=6.0.1
 
 # Shared runtime library (installed from GitHub, pinned to a commit).
-py-healthcare-common @ git+https://github.com/healthcare-org-app/healthcare-common.git@4a62d993695f6cc62f3abd701d1fa1694d14cfbe
+py-healthcare-common @ git+https://github.com/Postman-Devrel/healthcare-common.git@4a62d993695f6cc62f3abd701d1fa1694d14cfbe

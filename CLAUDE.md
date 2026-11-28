@@ -7,7 +7,7 @@ For any change to the contract, the code or the Postman objects, follow the `hea
 ## Local commands
 
 - `pytest -q`
-- `npx github:healthcare-org-app/healthcare-api-quality-gate#v1 run` (after `postman login`)
+- `npx github:Postman-Devrel/healthcare-api-quality-gate#v1 run` (after `postman login`)
 
 ## Service-specific rules
 
