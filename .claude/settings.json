@@ -3,7 +3,7 @@
     "healthcare-api-quality-gate": {
       "source": {
         "source": "github",
-        "repo": "healthcare-org-app/healthcare-api-quality-gate"
+        "repo": "Postman-Devrel/healthcare-api-quality-gate"
       }
     }
   },
